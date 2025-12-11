@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Progress</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <h1>Progress</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="lessons.html">Lessons</a>
+    <a href="progress.html">Progress</a>
+  </nav>
+</header>
+
+<main>
+
+  <div class="progress-bar">
+    <div class="progress" id="progress">0%</div>
+  </div>
+
+  <p id="progressText">0 of 5 lessons completed</p>
+
+  <button class="btn" id="submitBtn" onclick="confirmSubmit()">Submit Progress</button>
+  <button class="btn reset" onclick="resetProgress()">Reset</button>
+
+  <div class="notification" id="notification">✅ Progress Submitted Successfully!</div>
+
+</main>
+
+</body>
+</html>

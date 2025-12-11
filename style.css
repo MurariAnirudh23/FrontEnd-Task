@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap');
+
+:root {
+  --bg-gradient: radial-gradient(circle at top left, #0f0c29, #302b63, #24243e);
+  --card-gradient: linear-gradient(135deg, rgba(0,255,255,0.08), rgba(255,0,255,0.08));
+  --neon-blue: #00f0ff;
+  --neon-pink: #ff00de;
+  --neon-green: #39ff14;
+}
+
+body {
+  font-family: 'Orbitron', sans-serif;
+  margin: 0;
+  background: var(--bg-gradient);
+  color: #e0e0e0;
+  min-height: 100vh;
+}
+
+header {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  text-align: center;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  box-shadow: 0 0 25px var(--neon-blue);
+}
+header h1 {
+  color: var(--neon-pink);
+  text-shadow: 0 0 15px var(--neon-pink), 0 0 30px var(--neon-pink);
+}
+nav a {
+  margin: 0 15px;
+  color: var(--neon-blue);
+  text-decoration: none;
+  font-weight: 600;
+}
+nav a:hover {
+  color: var(--neon-green);
+  text-shadow: 0 0 12px var(--neon-green);
+}
+
+.hero {
+  text-align: center;
+  padding: 60px;
+}
+.hero h2 {
+  color: var(--neon-green);
+  text-shadow: 0 0 20px var(--neon-green);
+}
+.hero p {
+  color: #ccc;
+}
+
+.btn {
+  padding: 12px 24px;
+  border-radius: 30px;
+  border: 2px solid var(--neon-blue);
+  background: transparent;
+  color: var(--neon-blue);
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+.btn:hover {
+  background: var(--neon-blue);
+  color: #000;
+  box-shadow: 0 0 20px var(--neon-blue), 0 0 40px var(--neon-blue);
+}
+.btn.reset {
+  border-color: var(--neon-pink);
+  color: var(--neon-pink);
+}
+.btn.reset:hover {
+  background: var(--neon-pink);
+  color: #fff;
+  box-shadow: 0 0 20px var(--neon-pink), 0 0 40px var(--neon-pink);
+}
+
+.lesson-card {
+  background: var(--card-gradient);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 16px;
+  padding: 20px;
+  margin: 20px;
+  box-shadow: 0 0 25px rgba(0,255,255,0.2);
+}
+.lesson-card h3 {
+  color: var(--neon-pink);
+  text-shadow: 0 0 12px var(--neon-pink);
+}
+
+.progress-bar {
+  width: 80%;
+  margin: 30px auto;
+  background: rgba(255,255,255,0.1);
+  border-radius: 20px;
+  overflow: hidden;
+  height: 30px;
+}
+.progress {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--neon-blue), var(--neon-pink), var(--neon-green));
+  text-align: center;
+  line-height: 30px;
+  color: #000;
+  font-weight: bold;
+  transition: width 0.5s ease-in-out;
+}
+
+.notification {
+  display: none;
+  margin-top: 20px;
+  background: var(--neon-green);
+  padding: 12px;
+  border-radius: 12px;
+  text-align: center;
+  color: #000;
+  font-weight: 700;
+}
+
+/* Selected YES/NO button highlight */
+.selected {
+  background: var(--neon-green) !important;
+  color: #000 !important;
+  box-shadow: 0 0 20px var(--neon-green), 0 0 40px var(--neon-green);
+}

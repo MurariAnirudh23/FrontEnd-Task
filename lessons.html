@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lessons</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <h1>Lessons</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="lessons.html">Lessons</a>
+    <a href="progress.html">Progress</a>
+  </nav>
+</header>
+
+<main>
+
+  <div class="lesson-card">
+    <h3>HTML Fundamentals</h3>
+    <div class="buttons">
+      <button class="btn yes" onclick="markCompleted(0,true,this)">Yes</button>
+      <button class="btn no" onclick="markCompleted(0,false,this)">No</button>
+    </div>
+  </div>
+
+  <div class="lesson-card">
+    <h3>HTML Tags</h3>
+    <div class="buttons">
+      <button class="btn yes" onclick="markCompleted(1,true,this)">Yes</button>
+      <button class="btn no" onclick="markCompleted(1,false,this)">No</button>
+    </div>
+  </div>
+
+  <div class="lesson-card">
+    <h3>CSS Basics</h3>
+    <div class="buttons">
+      <button class="btn yes" onclick="markCompleted(2,true,this)">Yes</button>
+      <button class="btn no" onclick="markCompleted(2,false,this)">No</button>
+    </div>
+  </div>
+
+  <div class="lesson-card">
+    <h3>Advanced CSS</h3>
+    <div class="buttons">
+      <button class="btn yes" onclick="markCompleted(3,true,this)">Yes</button>
+      <button class="btn no" onclick="markCompleted(3,false,this)">No</button>
+    </div>
+  </div>
+
+  <div class="lesson-card">
+    <h3>JavaScript</h3>
+    <div class="buttons">
+      <button class="btn yes" onclick="markCompleted(4,true,this)">Yes</button>
+      <button class="btn no" onclick="markCompleted(4,false,this)">No</button>
+    </div>
+  </div>
+
+  <a class="btn" href="progress.html">View Progress</a>
+  <button class="btn reset" onclick="resetProgress()">Reset</button>
+
+</main>
+
+</body>
+</html>
